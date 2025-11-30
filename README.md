@@ -170,6 +170,14 @@ You can download the pre-trained weight via [HuggingFace](https://huggingface.co
 
 -----
 
+## Dataset Samples
+
+You can download the pre-trained weight via [HuggingFace](https://huggingface.co/datasets/KyungsuLee/SemanticDiffusion-for-Line-Art-dataset).
+
+For more datasets, please email (ksl@jbnu.ac.kr)
+
+-----
+
 ## 🤝 Acknowledgements
 
 This code is an unofficial implementation based on the research paper *"Semantic Line Diffusion: Character-Consistent Line Art Generation from Text-Annotated Storyboards"* (CVPR Submission).

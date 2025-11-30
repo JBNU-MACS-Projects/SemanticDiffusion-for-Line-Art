@@ -164,6 +164,12 @@ You can customize the model architecture and training hyperparameters in `config
 
 -----
 
+## Weight
+
+You can download the pre-trained weight via [HuggingFace](https://huggingface.co/KyungsuLee/Sketch-to-Line-Art/tree/main)
+
+-----
+
 ## 🤝 Acknowledgements
 
 This code is an unofficial implementation based on the research paper *"Semantic Line Diffusion: Character-Consistent Line Art Generation from Text-Annotated Storyboards"* (CVPR Submission).
